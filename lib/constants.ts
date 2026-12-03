@@ -37,7 +37,7 @@ export const EXTERNAL_URLS = {
 
 // Contact information
 export const CONTACT_INFO = {
-  email: "info@bizin.pt",
+  email: "redes@bizinportugal.com",
   phone: "+351 289 098 720",
   mobile: "+351 915 990 790",
   address: {

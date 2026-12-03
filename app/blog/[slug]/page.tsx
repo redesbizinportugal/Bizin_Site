@@ -199,7 +199,7 @@ export default async function BlogPostPage({
     contactPoint: {
       "@type": "ContactPoint",
       contactType: "Customer Service",
-      email: "info@bizin.pt",
+      email: "redes@bizinportugal.com",
       availableLanguage: ["Portuguese"],
     },
     sameAs: [
